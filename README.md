@@ -2,6 +2,8 @@
 
 **A prescription scribe for busy Indian OPDs. Talk normally, check one screen, sign.**
 
+**Try it: https://scribeos-ochre.vercel.app**. No sign-up. The three sample visits work without a microphone.
+
 A doctor in an Indian outpatient clinic may get only a few minutes per patient, and much of that goes into writing. ScribeOS listens to the visit in any mix of English and Indian languages and drafts the prescription. Every line can be traced back to the words, and the audio, it came from.
 
 > Demo for made-up patients only. Not a medical device and not for real care.
