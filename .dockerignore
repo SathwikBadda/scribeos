@@ -1,0 +1,11 @@
+.env*
+.venv
+.git
+.vercel
+**/__pycache__
+.pytest_cache
+.DS_Store
+docs
+test-audio
+screenshots
+.github

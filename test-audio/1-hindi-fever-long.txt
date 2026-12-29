@@ -1,0 +1,15 @@
+WHAT THE APP SHOULD PRODUCE
+Fever 3 days, headache, no cough. Temperature 101. Dolo 650 three times a day 5 days after food. Pan 40 morning before food 5 days. CBC. Review in 3 days. No allergies.
+
+WHAT WAS SAID
+Doctor: नमस्ते, आइए बैठिए। क्या तकलीफ़ है?
+Patient: डॉक्टर साहब, तीन दिन से बुखार है और सिर में बहुत दर्द रहता है।
+Doctor: खांसी या उल्टी हुई क्या?
+Patient: नहीं डॉक्टर, खांसी नहीं है, उल्टी भी नहीं हुई।
+Doctor: किसी दवा से एलर्जी है?
+Patient: नहीं, कोई एलर्जी नहीं है।
+Doctor: टेम्परेचर एक सौ एक है। वायरल फीवर लग रहा है।
+Doctor: डोलो 650, दिन में तीन बार, खाने के बाद, पांच दिन तक लेना।
+Doctor: पैन 40, सुबह खाली पेट, पांच दिन।
+Doctor: एक सी बी सी टेस्ट करवा लो, और तीन दिन बाद दिखाओ।
+Patient: ठीक है डॉक्टर, धन्यवाद।

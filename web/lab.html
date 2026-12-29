@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>How ScribeOS was tested</title><link rel="stylesheet" href="style.css"></head>
+<body><header class="top"><a class="brand" href="./" style="text-decoration:none"><span aria-hidden="true">℞</span> ScribeOS</a></header>
+<main><h1>How it was tested</h1><p class="muted" style="max-width:70ch;margin:8px 0 20px">Made-up conversations, each built around one mistake that would matter. The expected answer was written before the AI ran. Failures stay on this page. A small made-up set cannot show that the app is safe for real patients.</p><div id="out" class="card wide"></div></main>
+<script type="module">
+const out = document.querySelector('#out'), el = (t, x, c) => { const e = document.createElement(t); if (x != null) e.textContent = x; if (c) e.className = c; return e; };
+const r = await fetch('results.json').then(r => r.ok ? r.json() : null).catch(() => null);
+if (!r) out.append(el('p', 'The live test has not been run yet, so there are no results to show.'));
+else {
+  out.append(el('h2', `${r.passed} of ${r.total} cases passed`), el('p', `${r.model}, checked by ${r.verifier}. Run on ${r.date}. Typical time to a draft: ${r.median_seconds} seconds.`, 'muted'));
+  const t = el('table', null, 'table'), head = el('tr'); ['Case', 'What it tests', 'Result'].forEach(x => head.append(el('th', x))); t.append(head);
+  for (const c of r.cases) { const tr = el('tr'); tr.append(el('td', c.id), el('td', c.tests), el('td', c.ok ? 'Passed' : 'Failed: ' + c.problems.join('; '))); t.append(tr); }
+  out.append(t);
+}
+</script></body></html>

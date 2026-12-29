@@ -1,0 +1,215 @@
+{
+ "id": "sugar-telugu",
+ "title": "Diabetes review, Telugu and English",
+ "shows": "Dose changed, one medicine stopped",
+ "lines": [
+  {
+   "id": "L1",
+   "text": "Sugar ఎలా ఉంది?",
+   "speaker": "Doctor",
+   "start": 0.0,
+   "end": 1.23
+  },
+  {
+   "id": "L2",
+   "text": "ఉదయం sugar 180 ఉంది డాక్టర్.",
+   "speaker": "Patient",
+   "start": 1.58,
+   "end": 4.04
+  },
+  {
+   "id": "L3",
+   "text": "Metformin 500 వేసుకుంటున్నారా?",
+   "speaker": "Doctor",
+   "start": 4.39,
+   "end": 7.17
+  },
+  {
+   "id": "L4",
+   "text": "అవును, రోజుకు ఒకసారి.",
+   "speaker": "Patient",
+   "start": 7.52,
+   "end": 9.48
+  },
+  {
+   "id": "L5",
+   "text": "ఇప్పుడు Metformin 1000 చేద్దాం, ఉదయం రాత్రి, భోజనం తర్వాత, ముప్పై రోజులు.",
+   "speaker": "Doctor",
+   "start": 9.83,
+   "end": 15.79
+  },
+  {
+   "id": "L6",
+   "text": "Glynase ఆపండి.",
+   "speaker": "Doctor",
+   "start": 16.14,
+   "end": 17.44
+  },
+  {
+   "id": "L7",
+   "text": "మా నాన్నకి కూడా diabetes ఉంది.",
+   "speaker": "Patient",
+   "start": 17.79,
+   "end": 20.19
+  },
+  {
+   "id": "L8",
+   "text": "గుండె నొప్పి ఏమైనా ఉందా?",
+   "speaker": "Doctor",
+   "start": 20.54,
+   "end": 22.37
+  },
+  {
+   "id": "L9",
+   "text": "లేదు డాక్టర్.",
+   "speaker": "Patient",
+   "start": 22.72,
+   "end": 23.66
+  },
+  {
+   "id": "L10",
+   "text": "BP is 130/80. Get an HbA1c test.",
+   "speaker": "Doctor",
+   "start": 24.01,
+   "end": 29.12
+  },
+  {
+   "id": "L11",
+   "text": "ముప్పై రోజుల తర్వాత రండి.",
+   "speaker": "Doctor",
+   "start": 29.47,
+   "end": 31.4
+  }
+ ],
+ "facts": {
+  "summary": [
+   {
+    "text": "Diabetes review. Morning sugar was 180 on once-daily Metformin.",
+    "lines": [
+     "L2",
+     "L3",
+     "L4"
+    ]
+   },
+   {
+    "text": "No chest pain. Father also has diabetes.",
+    "lines": [
+     "L7",
+     "L8",
+     "L9"
+    ]
+   },
+   {
+    "text": "Metformin dose increased and Glynase stopped.",
+    "lines": [
+     "L5",
+     "L6"
+    ]
+   },
+   {
+    "text": "BP 130/80. HbA1c ordered; return in 30 days.",
+    "lines": [
+     "L10",
+     "L11"
+    ]
+   }
+  ],
+  "age": "",
+  "sex": "",
+  "complaints": [
+   {
+    "text": "Chest pain",
+    "duration": "",
+    "status": "absent",
+    "who": "patient",
+    "lines": [
+     "L8",
+     "L9"
+    ]
+   }
+  ],
+  "history": [
+   {
+    "text": "Diabetes (father)",
+    "duration": "",
+    "status": "present",
+    "who": "family",
+    "lines": [
+     "L7"
+    ]
+   }
+  ],
+  "allergies": [],
+  "vitals": [
+   {
+    "name": "Morning sugar",
+    "value": "180",
+    "lines": [
+     "L2"
+    ]
+   },
+   {
+    "name": "BP",
+    "value": "130/80",
+    "lines": [
+     "L10"
+    ]
+   }
+  ],
+  "diagnoses": [],
+  "medicines": [
+   {
+    "name": "Metformin",
+    "heard": "Metformin",
+    "strength": "1000 mg",
+    "form": "tablet",
+    "frequency": "1-0-1",
+    "food": "after food",
+    "duration": "30 days",
+    "action": "change",
+    "lines": [
+     "L5"
+    ]
+   },
+   {
+    "name": "Glynase",
+    "heard": "Glynase",
+    "strength": "",
+    "form": "tablet",
+    "frequency": "",
+    "food": "",
+    "duration": "",
+    "action": "stop",
+    "lines": [
+     "L6"
+    ]
+   }
+  ],
+  "tests": [
+   {
+    "text": "HbA1c",
+    "lines": [
+     "L10"
+    ]
+   }
+  ],
+  "advice": [],
+  "follow_up": {
+   "text": "Review after 30 days",
+   "days": "30",
+   "lines": [
+    "L11"
+   ]
+  },
+  "doctor_lines": [
+   "L1",
+   "L3",
+   "L5",
+   "L6",
+   "L8",
+   "L10",
+   "L11"
+  ]
+ },
+ "audio": "samples/sugar-telugu.m4a"
+}

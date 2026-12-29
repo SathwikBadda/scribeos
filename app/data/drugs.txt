@@ -1,0 +1,185 @@
+# name|ingredients|class|usual strengths|* = send to speech model as a key term
+# Hand-curated for a demo from general knowledge. NOT a clinical reference. Needs pharmacist review before real use.
+Dolo|paracetamol|analgesic|500,650|*
+Crocin|paracetamol|analgesic|500,650|*
+Calpol|paracetamol|analgesic|500,650|*
+Paracetamol|paracetamol|analgesic|500,650,1000|*
+Combiflam|ibuprofen+paracetamol|nsaid||*
+Brufen|ibuprofen|nsaid|200,400,600|
+Ibuprofen|ibuprofen|nsaid|200,400,600|
+Voveran|diclofenac|nsaid|50,75,100|*
+Diclofenac|diclofenac|nsaid|50,75,100|
+Volini|diclofenac|nsaid||
+Zerodol|aceclofenac|nsaid|100,200|
+Zerodol-P|aceclofenac+paracetamol|nsaid||
+Zerodol-SP|aceclofenac+paracetamol+serratiopeptidase|nsaid||*
+Hifenac-P|aceclofenac+paracetamol|nsaid||
+Aceclofenac|aceclofenac|nsaid|100,200|
+Naproxen|naproxen|nsaid|250,500|
+Naxdom|naproxen+domperidone|nsaid|250,500|
+Nise|nimesulide|nsaid|100|
+Meftal|mefenamic acid|nsaid|250,500|
+Meftal-Spas|mefenamic acid+dicyclomine|nsaid||*
+Ultracet|tramadol+paracetamol|opioid||
+Pan|pantoprazole|ppi|20,40|*
+Pantocid|pantoprazole|ppi|20,40|
+Pantoprazole|pantoprazole|ppi|20,40|*
+Pan-D|pantoprazole+domperidone|ppi||*
+Omez|omeprazole|ppi|10,20,40|*
+Omeprazole|omeprazole|ppi|10,20,40|
+Razo|rabeprazole|ppi|10,20|
+Rabeprazole|rabeprazole|ppi|10,20|
+Nexpro|esomeprazole|ppi|20,40|
+Rantac|ranitidine|h2 blocker|150,300|*
+Ranitidine|ranitidine|h2 blocker|150,300|
+Famotidine|famotidine|h2 blocker|20,40|
+Gelusil|antacid|antacid||
+Digene|antacid|antacid||
+Emeset|ondansetron|antiemetic|4,8|*
+Ondansetron|ondansetron|antiemetic|4,8|
+Domstal|domperidone|antiemetic|10|
+Domperidone|domperidone|antiemetic|10|
+Perinorm|metoclopramide|antiemetic|10|
+Stemetil|prochlorperazine|antiemetic|5|
+Cyclopam|dicyclomine+paracetamol|antispasmodic||
+Buscopan|hyoscine butylbromide|antispasmodic|10|
+Loperamide|loperamide|antidiarrhoeal|2|
+Electral|oral rehydration salts|ors||*
+ORS|oral rehydration salts|ors||*
+Sporlac|lactobacillus|probiotic||
+Enterogermina|bacillus clausii|probiotic||
+Dulcoflex|bisacodyl|laxative|5|
+Duphalac|lactulose|laxative||
+Amoxicillin|amoxicillin|penicillin|250,500|*
+Mox|amoxicillin|penicillin|250,500|
+Augmentin|amoxicillin+clavulanic acid|penicillin|375,625,1000|*
+Clavam|amoxicillin+clavulanic acid|penicillin|375,625,1000|
+Moxikind-CV|amoxicillin+clavulanic acid|penicillin|375,625|
+Ampicillin|ampicillin|penicillin|250,500|
+Azithral|azithromycin|macrolide|250,500|*
+Azee|azithromycin|macrolide|250,500|
+Azithromycin|azithromycin|macrolide|250,500|*
+Clarithromycin|clarithromycin|macrolide|250,500|
+Taxim-O|cefixime|cephalosporin|100,200|*
+Zifi|cefixime|cephalosporin|100,200|
+Cefixime|cefixime|cephalosporin|100,200|
+Ceftum|cefuroxime|cephalosporin|250,500|
+Cefuroxime|cefuroxime|cephalosporin|250,500|
+Cefpodoxime|cefpodoxime|cephalosporin|100,200|
+Cephalexin|cephalexin|cephalosporin|250,500|
+Ciplox|ciprofloxacin|fluoroquinolone|250,500|*
+Ciprofloxacin|ciprofloxacin|fluoroquinolone|250,500|
+Levofloxacin|levofloxacin|fluoroquinolone|250,500,750|
+Ofloxacin|ofloxacin|fluoroquinolone|200,400|
+Zanocin|ofloxacin|fluoroquinolone|200,400|
+O2|ofloxacin+ornidazole|fluoroquinolone||
+Norflox|norfloxacin|fluoroquinolone|400|
+Norflox-TZ|norfloxacin+tinidazole|fluoroquinolone||
+Flagyl|metronidazole|nitroimidazole|200,400|
+Metrogyl|metronidazole|nitroimidazole|200,400|*
+Metronidazole|metronidazole|nitroimidazole|200,400|
+Doxycycline|doxycycline|tetracycline|100|
+Nitrofurantoin|nitrofurantoin|antibiotic|50,100|
+Septran|sulfamethoxazole+trimethoprim|sulfonamide||
+Bactrim|sulfamethoxazole+trimethoprim|sulfonamide||
+Cotrimoxazole|sulfamethoxazole+trimethoprim|sulfonamide||
+Albendazole|albendazole|anthelmintic|400|
+Zentel|albendazole|anthelmintic|400|
+Ivermectin|ivermectin|anthelmintic|6,12|
+Fluconazole|fluconazole|antifungal|50,150,200|
+Forcan|fluconazole|antifungal|50,150,200|
+Itraconazole|itraconazole|antifungal|100,200|
+Candid|clotrimazole|antifungal||
+Acyclovir|acyclovir|antiviral|200,400,800|
+Cetzine|cetirizine|antihistamine|5,10|
+Okacet|cetirizine|antihistamine|10|*
+Cetirizine|cetirizine|antihistamine|5,10|*
+Levocetirizine|levocetirizine|antihistamine|5|
+Levocet|levocetirizine|antihistamine|5|
+Allegra|fexofenadine|antihistamine|30,120,180|*
+Fexofenadine|fexofenadine|antihistamine|30,120,180|
+Avil|pheniramine|antihistamine|25,50|
+Montair|montelukast|leukotriene blocker|4,5,10|
+Montelukast|montelukast|leukotriene blocker|4,5,10|
+Montair-LC|montelukast+levocetirizine|antihistamine||*
+Montek-LC|montelukast+levocetirizine|antihistamine||
+Sinarest|paracetamol+phenylephrine+chlorpheniramine|cold remedy||*
+Cheston Cold|cetirizine+paracetamol+phenylephrine|cold remedy||
+Ascoril LS|ambroxol+levosalbutamol+guaifenesin|cough syrup||*
+Mucinac|acetylcysteine|mucolytic|600|
+Asthalin|salbutamol|bronchodilator|2,4,100|*
+Salbutamol|salbutamol|bronchodilator|2,4,100|
+Levolin|levosalbutamol|bronchodilator|1,2,50|
+Duolin|levosalbutamol+ipratropium|bronchodilator||
+Budecort|budesonide|steroid|100,200,400|
+Foracort|budesonide+formoterol|steroid|100,200,400|
+Deriphyllin|etofylline+theophylline|bronchodilator|150,300|
+Wysolone|prednisolone|steroid|5,10,20,40|
+Prednisolone|prednisolone|steroid|5,10,20,40|
+Medrol|methylprednisolone|steroid|4,8,16|
+Dexamethasone|dexamethasone|steroid|0.5,4|
+Glycomet|metformin|antidiabetic|250,500,850,1000|*
+Metformin|metformin|antidiabetic|250,500,850,1000|*
+Glycomet-GP|metformin+glimepiride|antidiabetic|0.5,1,2|
+Amaryl|glimepiride|antidiabetic|1,2,3,4|
+Glimepiride|glimepiride|antidiabetic|1,2,3,4|
+Glynase|glipizide|antidiabetic|5|
+Januvia|sitagliptin|antidiabetic|25,50,100|
+Janumet|sitagliptin+metformin|antidiabetic||
+Galvus|vildagliptin|antidiabetic|50|
+Jardiance|empagliflozin|antidiabetic|10,25|
+Forxiga|dapagliflozin|antidiabetic|5,10|
+Dapagliflozin|dapagliflozin|antidiabetic|5,10|
+Telma|telmisartan|arb|20,40,80|*
+Telmisartan|telmisartan|arb|20,40,80|*
+Telma-H|telmisartan+hydrochlorothiazide|arb||
+Telma-AM|telmisartan+amlodipine|arb||
+Losar|losartan|arb|25,50,100|
+Losartan|losartan|arb|25,50,100|
+Olmesartan|olmesartan|arb|10,20,40|
+Amlong|amlodipine|calcium blocker|2.5,5,10|*
+Amlodipine|amlodipine|calcium blocker|2.5,5,10|*
+Stamlo|amlodipine|calcium blocker|2.5,5,10|
+Envas|enalapril|ace inhibitor|2.5,5,10|
+Ramipril|ramipril|ace inhibitor|1.25,2.5,5,10|
+Cardace|ramipril|ace inhibitor|1.25,2.5,5,10|
+Atenolol|atenolol|beta blocker|25,50,100|
+Metoprolol|metoprolol|beta blocker|12.5,25,50,100|
+Met-XL|metoprolol|beta blocker|12.5,25,50,100|
+Bisoprolol|bisoprolol|beta blocker|2.5,5,10|
+Lasix|furosemide|diuretic|40|
+Dytor|torsemide|diuretic|5,10,20|
+Aldactone|spironolactone|diuretic|25,50,100|
+Ecosprin|aspirin|nsaid|75,150,325|*
+Aspirin|aspirin|nsaid|75,150,325|
+Ecosprin-AV|aspirin+atorvastatin|nsaid|75,150|
+Clopidogrel|clopidogrel|antiplatelet|75|
+Clopilet|clopidogrel|antiplatelet|75|
+Atorva|atorvastatin|statin|10,20,40,80|
+Atorvastatin|atorvastatin|statin|10,20,40,80|*
+Rosuvas|rosuvastatin|statin|5,10,20,40|
+Rosuvastatin|rosuvastatin|statin|5,10,20,40|
+Thyronorm|levothyroxine|thyroid|12.5,25,50,75,88,100,112,125,137,150|*
+Eltroxin|levothyroxine|thyroid|25,50,75,88,100,125,150|
+Warfarin|warfarin|anticoagulant|1,2,3,5|
+Shelcal|calcium+vitamin d3|supplement|250,500|*
+Uprise-D3|cholecalciferol|supplement|1000,2000,60000|
+Becosules|b complex|supplement||
+Neurobion Forte|b complex|supplement||
+Zincovit|multivitamin|supplement||
+Limcee|vitamin c|supplement|500|
+Livogen|iron+folic acid|supplement||
+Orofer-XT|iron+folic acid|supplement||
+Folvite|folic acid|supplement|5|
+Gabapentin|gabapentin|nerve pain|100,300,400|
+Pregabalin|pregabalin|nerve pain|50,75,150|
+Amitriptyline|amitriptyline|antidepressant|10,25,50|
+Escitalopram|escitalopram|antidepressant|5,10,20|
+Alprax|alprazolam|benzodiazepine|0.25,0.5,1|
+Alprazolam|alprazolam|benzodiazepine|0.25,0.5,1|
+Vertin|betahistine|vertigo|8,16,24|*
+Stugeron|cinnarizine|vertigo|25,75|
+Thiocolchicoside|thiocolchicoside|muscle relaxant|4,8|
+Tranexamic acid|tranexamic acid|antifibrinolytic|500|
+Betadine|povidone iodine|antiseptic||
+T-Bact|mupirocin|topical antibiotic||

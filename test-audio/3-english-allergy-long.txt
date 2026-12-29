@@ -1,0 +1,15 @@
+WHAT THE APP SHOULD PRODUCE
+Must warn: penicillin allergy against Augmentin, and paracetamol in both Sinarest and Dolo. Sign stays locked until resolved.
+
+WHAT WAS SAID
+Doctor: Good morning. What brings you here today?
+Patient: I have throat pain since two days, and fever since yesterday.
+Doctor: Any cough or breathing difficulty?
+Patient: No cough, and breathing is fine.
+Doctor: Are you allergic to any medicine?
+Patient: Yes, penicillin. I got a rash all over last time.
+Doctor: Your throat is red. This looks like acute pharyngitis.
+Doctor: Take Augmentin 625, twice a day after food, for five days.
+Doctor: Take Sinarest twice a day for three days.
+Doctor: And Dolo 650 only when needed for fever.
+Doctor: Do warm salt water gargles, and come back after five days.

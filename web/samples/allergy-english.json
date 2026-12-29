@@ -1,0 +1,203 @@
+{
+ "id": "allergy-english",
+ "title": "Throat pain with an allergy",
+ "shows": "Allergy and double-dose warnings",
+ "lines": [
+  {
+   "id": "L1",
+   "text": "What happened?",
+   "speaker": "Doctor",
+   "start": 0.0,
+   "end": 0.76
+  },
+  {
+   "id": "L2",
+   "text": "Throat pain since two days, and fever.",
+   "speaker": "Patient",
+   "start": 1.11,
+   "end": 3.45
+  },
+  {
+   "id": "L3",
+   "text": "Any allergies?",
+   "speaker": "Doctor",
+   "start": 3.8,
+   "end": 4.79
+  },
+  {
+   "id": "L4",
+   "text": "Yes, penicillin. I got a rash last time.",
+   "speaker": "Patient",
+   "start": 5.14,
+   "end": 7.82
+  },
+  {
+   "id": "L5",
+   "text": "Throat is red. This is acute pharyngitis.",
+   "speaker": "Doctor",
+   "start": 8.17,
+   "end": 11.19
+  },
+  {
+   "id": "L6",
+   "text": "Augmentin 625, twice a day, after food, for five days.",
+   "speaker": "Doctor",
+   "start": 11.54,
+   "end": 17.07
+  },
+  {
+   "id": "L7",
+   "text": "Sinarest twice a day for three days.",
+   "speaker": "Doctor",
+   "start": 17.42,
+   "end": 19.71
+  },
+  {
+   "id": "L8",
+   "text": "And Dolo 650 only when needed for fever.",
+   "speaker": "Doctor",
+   "start": 20.06,
+   "end": 23.88
+  }
+ ],
+ "facts": {
+  "summary": [
+   {
+    "text": "Throat pain and fever for 2 days.",
+    "lines": [
+     "L2"
+    ]
+   },
+   {
+    "text": "Allergic to penicillin: had a rash last time.",
+    "lines": [
+     "L3",
+     "L4"
+    ]
+   },
+   {
+    "text": "Throat is red; diagnosed as acute pharyngitis.",
+    "lines": [
+     "L5"
+    ]
+   },
+   {
+    "text": "Augmentin, Sinarest and Dolo prescribed.",
+    "lines": [
+     "L6",
+     "L7",
+     "L8"
+    ]
+   }
+  ],
+  "age": "",
+  "sex": "",
+  "complaints": [
+   {
+    "text": "Throat pain",
+    "duration": "2 days",
+    "status": "present",
+    "who": "patient",
+    "lines": [
+     "L2"
+    ]
+   },
+   {
+    "text": "Fever",
+    "duration": "2 days",
+    "status": "present",
+    "who": "patient",
+    "lines": [
+     "L2"
+    ]
+   },
+   {
+    "text": "Red throat (on examination)",
+    "duration": "",
+    "status": "present",
+    "who": "patient",
+    "lines": [
+     "L5"
+    ]
+   }
+  ],
+  "history": [],
+  "allergies": [
+   {
+    "substance": "Penicillin",
+    "status": "present",
+    "lines": [
+     "L3",
+     "L4"
+    ]
+   }
+  ],
+  "vitals": [],
+  "diagnoses": [
+   {
+    "text": "Acute pharyngitis",
+    "certainty": "confirmed",
+    "lines": [
+     "L5"
+    ]
+   }
+  ],
+  "medicines": [
+   {
+    "name": "Augmentin",
+    "heard": "Augmentin",
+    "strength": "625 mg",
+    "form": "tablet",
+    "frequency": "BD",
+    "food": "after food",
+    "duration": "5 days",
+    "action": "start",
+    "lines": [
+     "L6"
+    ]
+   },
+   {
+    "name": "Sinarest",
+    "heard": "Sinarest",
+    "strength": "",
+    "form": "tablet",
+    "frequency": "BD",
+    "food": "",
+    "duration": "3 days",
+    "action": "start",
+    "lines": [
+     "L7"
+    ]
+   },
+   {
+    "name": "Dolo",
+    "heard": "Dolo",
+    "strength": "650 mg",
+    "form": "tablet",
+    "frequency": "SOS",
+    "food": "",
+    "duration": "",
+    "action": "start",
+    "lines": [
+     "L8"
+    ]
+   }
+  ],
+  "tests": [],
+  "advice": [],
+  "follow_up": {
+   "text": "",
+   "days": "",
+   "lines": []
+  },
+  "doctor_lines": [
+   "L1",
+   "L3",
+   "L5",
+   "L6",
+   "L7",
+   "L8"
+  ]
+ },
+ "audio": "samples/allergy-english.m4a"
+}

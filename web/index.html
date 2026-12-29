@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ScribeOS: talk, check, sign</title>
+<meta name="description" content="A prescription scribe for busy Indian OPDs.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230f766e'/><text x='16' y='23' font-size='20' text-anchor='middle' fill='white' font-family='serif'>℞</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <button class="brand" id="go-home"><span aria-hidden="true">℞</span> ScribeOS</button>
+  <nav><button id="go-history">Past visits</button><button id="go-doctor">My details</button></nav>
+</header>
+<main id="app" tabindex="-1"></main>
+<footer class="foot">Demo for made-up patients only. Not for real care. <a href="lab.html">How it was tested</a></footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="dialog"></dialog>
+<datalist id="drug-list"></datalist>
+<script type="module" src="app.js"></script>
+</body>
+</html>

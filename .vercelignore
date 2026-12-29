@@ -1,0 +1,11 @@
+.venv
+.env*
+tests
+evals
+scripts
+Dockerfile
+docker-compose.yml
+docs
+test-audio
+screenshots
+.github

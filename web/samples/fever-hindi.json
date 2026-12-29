@@ -1,0 +1,238 @@
+{
+ "id": "fever-hindi",
+ "title": "Fever, Hindi and English",
+ "shows": "A detail the note leaves out",
+ "lines": [
+  {
+   "id": "L1",
+   "text": "Good morning, what is the problem?",
+   "speaker": "Doctor",
+   "start": 0.0,
+   "end": 2.2
+  },
+  {
+   "id": "L2",
+   "text": "डॉक्टर साहब, तीन दिन से fever है और सिर में बहुत दर्द है।",
+   "speaker": "Patient",
+   "start": 2.55,
+   "end": 6.47
+  },
+  {
+   "id": "L3",
+   "text": "Any cough or vomiting?",
+   "speaker": "Doctor",
+   "start": 6.82,
+   "end": 8.17
+  },
+  {
+   "id": "L4",
+   "text": "नहीं डॉक्टर।",
+   "speaker": "Patient",
+   "start": 8.52,
+   "end": 9.37
+  },
+  {
+   "id": "L5",
+   "text": "कल थोड़ा चक्कर भी आया था।",
+   "speaker": "Patient",
+   "start": 9.72,
+   "end": 11.47
+  },
+  {
+   "id": "L6",
+   "text": "Temperature is 101. Looks like viral fever.",
+   "speaker": "Doctor",
+   "start": 11.82,
+   "end": 15.77
+  },
+  {
+   "id": "L7",
+   "text": "Dolo 650 दिन में तीन बार, खाने के बाद, पांच दिन।",
+   "speaker": "Doctor",
+   "start": 16.12,
+   "end": 20.39
+  },
+  {
+   "id": "L8",
+   "text": "Pan 40 सुबह खाली पेट, पांच दिन।",
+   "speaker": "Doctor",
+   "start": 20.74,
+   "end": 23.25
+  },
+  {
+   "id": "L9",
+   "text": "CBC करवा लो, और तीन दिन बाद दिखाओ।",
+   "speaker": "Doctor",
+   "start": 23.6,
+   "end": 26.49
+  },
+  {
+   "id": "L10",
+   "text": "पानी ज़्यादा पीना।",
+   "speaker": "Doctor",
+   "start": 26.84,
+   "end": 27.89
+  }
+ ],
+ "facts": {
+  "summary": [
+   {
+    "text": "Came with fever for 3 days and a severe headache.",
+    "lines": [
+     "L2"
+    ]
+   },
+   {
+    "text": "Denies cough and vomiting.",
+    "lines": [
+     "L3",
+     "L4"
+    ]
+   },
+   {
+    "text": "Temperature 101. The doctor suspects viral fever.",
+    "lines": [
+     "L6"
+    ]
+   },
+   {
+    "text": "Dolo and Pan prescribed, CBC ordered.",
+    "lines": [
+     "L7",
+     "L8",
+     "L9"
+    ]
+   },
+   {
+    "text": "Advised to drink more water and return in 3 days.",
+    "lines": [
+     "L9",
+     "L10"
+    ]
+   }
+  ],
+  "age": "",
+  "sex": "",
+  "complaints": [
+   {
+    "text": "Fever",
+    "duration": "3 days",
+    "status": "present",
+    "who": "patient",
+    "lines": [
+     "L2"
+    ]
+   },
+   {
+    "text": "Severe headache",
+    "duration": "3 days",
+    "status": "present",
+    "who": "patient",
+    "lines": [
+     "L2"
+    ]
+   },
+   {
+    "text": "Cough",
+    "duration": "",
+    "status": "absent",
+    "who": "patient",
+    "lines": [
+     "L3",
+     "L4"
+    ]
+   },
+   {
+    "text": "Vomiting",
+    "duration": "",
+    "status": "absent",
+    "who": "patient",
+    "lines": [
+     "L3",
+     "L4"
+    ]
+   }
+  ],
+  "history": [],
+  "allergies": [],
+  "vitals": [
+   {
+    "name": "Temperature",
+    "value": "101 °F",
+    "lines": [
+     "L6"
+    ]
+   }
+  ],
+  "diagnoses": [
+   {
+    "text": "Viral fever",
+    "certainty": "suspected",
+    "lines": [
+     "L6"
+    ]
+   }
+  ],
+  "medicines": [
+   {
+    "name": "Dolo",
+    "heard": "Dolo",
+    "strength": "650 mg",
+    "form": "tablet",
+    "frequency": "1-1-1",
+    "food": "after food",
+    "duration": "5 days",
+    "action": "start",
+    "lines": [
+     "L7"
+    ]
+   },
+   {
+    "name": "Pan",
+    "heard": "Pan",
+    "strength": "40 mg",
+    "form": "tablet",
+    "frequency": "1-0-0",
+    "food": "before food",
+    "duration": "5 days",
+    "action": "start",
+    "lines": [
+     "L8"
+    ]
+   }
+  ],
+  "tests": [
+   {
+    "text": "CBC",
+    "lines": [
+     "L9"
+    ]
+   }
+  ],
+  "advice": [
+   {
+    "text": "Drink plenty of water",
+    "lines": [
+     "L10"
+    ]
+   }
+  ],
+  "follow_up": {
+   "text": "Review after 3 days",
+   "days": "3",
+   "lines": [
+    "L9"
+   ]
+  },
+  "doctor_lines": [
+   "L1",
+   "L3",
+   "L6",
+   "L7",
+   "L8",
+   "L9",
+   "L10"
+  ]
+ },
+ "audio": "samples/fever-hindi.m4a"
+}

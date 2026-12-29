@@ -1,0 +1,14 @@
+WHAT THE APP SHOULD PRODUCE
+Fasting sugar 180. Metformin raised to 1000, morning and night after food, 30 days. Glynase stopped. Father has diabetes (family history only). No chest pain. BP 130/80. HbA1c.
+
+WHAT WAS SAID
+Doctor: నమస్తే, ఎలా ఉన్నారు? షుగర్ ఎంత ఉంది?
+Patient: ఉదయం షుగర్ నూట ఎనభై ఉంది డాక్టర్.
+Doctor: మెట్‌ఫార్మిన్ 500 వేసుకుంటున్నారా?
+Patient: అవును డాక్టర్, రోజుకు ఒకసారి వేసుకుంటున్నాను.
+Doctor: గుండె నొప్పి ఏమైనా ఉందా?
+Patient: లేదు డాక్టర్. కానీ మా నాన్నకి కూడా డయాబెటిస్ ఉంది.
+Doctor: ఇప్పుడు మెట్‌ఫార్మిన్ 1000 వేసుకోండి, ఉదయం మరియు రాత్రి, భోజనం తర్వాత, ముప్పై రోజులు.
+Doctor: గ్లైనేజ్ మందు ఆపండి.
+Doctor: Blood pressure is 130 by 80. Please get an HbA1c test.
+Doctor: ముప్పై రోజుల తర్వాత మళ్ళీ రండి.
