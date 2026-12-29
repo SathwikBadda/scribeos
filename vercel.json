@@ -1,5 +1,11 @@
 {
+  "regions": [
+    "bom1"
+  ],
   "functions": {
-    "app/main.py": { "maxDuration": 120, "excludeFiles": "{tests/**,evals/**,scripts/**,.venv/**}" }
+    "app/main.py": {
+      "maxDuration": 120,
+      "excludeFiles": "{tests/**,evals/**,scripts/**,.venv/**}"
+    }
   }
 }

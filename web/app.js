@@ -218,9 +218,10 @@ const accepted = (o, x) => { (o._ok ||= []).push(`${x.path.split('.')[2] || ''}:
 let checking = 0;
 async function recheck() {
   const n = ++checking, mine = visit;
+  visit.stale = 'checking'; // Sign stays locked until the edited note itself has been checked
   save(); review();
-  try { const r = await api('check', { facts: visit.facts, lines: visit.lines }); if (n === checking && visit === mine) { absorb(r); save(); review(); } }
-  catch (e) { toast(e.message); }
+  try { const r = await api('check', { facts: visit.facts, lines: visit.lines }); if (n === checking && visit === mine) { mine.stale = ''; absorb(r); save(); review(); } }
+  catch (e) { if (n === checking && visit === mine) { mine.stale = 'failed'; save(); review(); toast(e.message); } }
 }
 function edit(m, field, value) {
   if (m[field] === value) return;
@@ -317,7 +318,7 @@ function review() {
       stops.map(m => h('li', { class: issuesFor('medicines', f.medicines.indexOf(m)).some(x => x.level === 'block') ? 'bad' : '' }, h('b', {}, `Stop ${m.name}`))), f.tests.length > 0 && h('li', {}, h('b', {}, 'Tests'), h('span', {}, f.tests.map(t => t.text).join(', '))), f.follow_up.text && h('li', {}, h('b', {}, 'Follow-up'), h('span', {}, f.follow_up.text)),
       !rx.length && !stops.length && h('li', {}, h('b', {}, 'No medicines were prescribed'))));
   const typed = h('input', { class: 'field', placeholder: 'Say or type a fix: “Pan 40 before food, 5 days”', 'aria-label': 'Fix by typing', disabled: !health.ai, onkeydown: e => { if (e.key === 'Enter' && typed.value.trim()) applyFix(typed.value.trim()); } });
-  const ready = visit.second !== 'waiting' && !blocks;
+  const ready = visit.second !== 'waiting' && !blocks && !visit.stale;
   show(
     visit.saved && h('p', { class: 'notice' }, visit.savedWhy ? `Showing the saved example, because: ${visit.savedWhy}` : 'Saved example. The facts were prepared in advance; the safety checks are running now.'),
     visit.backup && h('p', { class: 'notice' }, 'The backup speech service was used. Check medicine names with extra care.'),
@@ -341,7 +342,8 @@ function review() {
         h('div', { class: 'sec' }, h('h3', {}, 'Follow-up'), h('input', { class: 'field', value: f.follow_up.text, placeholder: 'not said', 'aria-label': 'Follow-up', onfocus: () => mark(f.follow_up), onchange: e => { const t = e.target.value.trim(); f.follow_up = { text: t, days: t.match(/(\d+)\s*day/i)?.[1] || '', lines: [] }; visit.edits++; recheck(); } })),
         section('Diagnosis', 'diagnoses'), section('Symptoms', 'complaints'), section('Examination', 'vitals'), section('History', 'history'), section('Advice', 'advice'),
         h('div', { class: 'facts', style: 'padding-top:10px' }, [['Diagnosis', 'diagnoses'], ['Symptom', 'complaints'], ['Examination', 'vitals'], ['History', 'history'], ['Test', 'tests'], ['Advice', 'advice']].filter(([, g]) => !f[g].length).map(([t, g]) => h('button', { class: 'add', onclick: () => addTo(g) }, '+ ' + t))))),
-    h('div', { class: 'signbar' }, h('div', {}, h(blocks ? 'button' : 'span', { 'aria-live': 'polite', class: blocks ? 'jump' : '', onclick: () => $('.issue.block')?.scrollIntoView({ block: 'center', behavior: 'smooth' }) }, blocks ? `${blocks} to resolve before signing. Show me` : visit.second === 'waiting' ? 'Double-checking medicines, allergies and denials' : visit.second === 'failed' ? 'The second check could not run. Check medicines and allergies yourself.' : open.length ? `Ready. ${open.length} worth a look` : 'Ready to sign'),
+    h('div', { class: 'signbar' }, h('div', {}, h(blocks || visit.stale === 'failed' ? 'button' : 'span', { 'aria-live': 'polite', class: blocks || visit.stale === 'failed' ? 'jump' : '', onclick: () => visit.stale === 'failed' ? recheck() : $('.issue.block')?.scrollIntoView({ block: 'center', behavior: 'smooth' }) },
+        visit.stale === 'failed' ? 'The safety check did not run. Try again' : visit.stale ? 'Checking your change' : blocks ? `${blocks} to resolve before signing. Show me` : visit.second === 'waiting' ? 'Double-checking medicines, allergies and denials' : visit.second === 'failed' ? 'The second check could not run. Check medicines and allergies yourself.' : open.length ? `Ready. ${open.length} worth a look` : 'Ready to sign'),
       h('button', { class: 'btn quiet to-rx', onclick: () => setFull(!full) }, full ? 'Conversation' : 'Full prescription'),
       h('button', { class: 'btn main', disabled: !ready, onclick: sign }, 'Sign'))));
   if (scrolled && $('.talk ol')) $('.talk ol').scrollTop = scrolled;
@@ -382,7 +384,7 @@ async function applyFix(words) {
   toast('Applying: ' + words);
   let r;
   try { r = await api('fix', { words, line_id: id, medicines: meds }); } catch (e) { toast(e.message); return review(); }
-  if (visit !== mine) return;
+  if (visit !== mine || mine.status !== 'draft') return; // never change a note that was signed meanwhile
   visit.lines.push({ id, text: words, speaker: 'You, correcting', start: null, end: null });
   if (visit.facts.doctor_lines.length) visit.facts.doctor_lines.push(id);
   const gone = [];
@@ -438,6 +440,7 @@ async function downloadPdf(e) {
 
 /* ---------- signed ---------- */
 function sign() {
+  if (visit.stale) return;
   if (visit.facts.medicines.some(m => !m.name.trim())) return toast('One medicine has no name. Fill it in or remove it.');
   full = false; visit.status = 'signed'; visit.signed = Date.now(); visit.firstSigned ||= visit.signed; visit.by = doctor.get();
   save(); signed(); app.focus({ preventScroll: true }); scrollTo(0, 0);
@@ -480,7 +483,7 @@ async function history() {
   show(h('div', { class: 'row', style: 'justify-content:space-between' }, h('h1', {}, 'Past visits'), all.length > 0 && h('button', { class: 'btn quiet', onclick: async () => { if (confirm('Delete every visit on this device?')) { await visits.clear(); history(); } } }, 'Delete all')),
     h('p', { class: 'muted' }, done.length ? `Average ${human(avg)} from end of visit to signature, over ${done.length} signed. ` : '', 'Visits are kept only in this browser.'),
     h('div', { class: 'list' }, all.length ? all.map(v => h('div', { class: 'card item' }, h('div', {}, h('b', {}, v.patient.name || 'Unnamed patient'), h('p', { class: 'muted small' }, new Date(v.created).toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short' }) + ' · ' + (v.facts ? v.facts.diagnoses[0]?.text || v.facts.complaints[0]?.text || 'No diagnosis' : 'Not processed yet'))),
-      h('div', { class: 'row' }, h('span', { class: 'tag' }, { signed: 'Signed', draft: 'Draft', recorded: 'Saved audio' }[v.status]), h('button', { class: 'btn', onclick: () => { visit = v; selected = null; full = false; if (!v.facts) return process(); if (v.second === 'waiting') secondCheck(); review(); } }, 'Open'), h('button', { class: 'x', 'aria-label': 'Delete visit', onclick: async () => { await visits.remove(v.id); history(); } }, '×')))) : h('p', { class: 'muted' }, 'No visits yet. Record one or open a sample.')));
+      h('div', { class: 'row' }, h('span', { class: 'tag' }, { signed: 'Signed', draft: 'Draft', recorded: 'Saved audio' }[v.status]), h('button', { class: 'btn', onclick: () => { visit = v; selected = null; full = false; if (!v.facts) return process(); if (v.second === 'waiting') secondCheck(); if (v.stale) recheck(); else review(); } }, 'Open'), h('button', { class: 'x', 'aria-label': 'Delete visit', onclick: async () => { await visits.remove(v.id); history(); } }, '×')))) : h('p', { class: 'muted' }, 'No visits yet. Record one or open a sample.')));
 }
 function details() {
   const d = doctor.get(), f = Object.fromEntries([['name', 'Name'], ['degree', 'Qualification'], ['reg', 'Registration number'], ['clinic', 'Clinic']].map(([k, t]) => [k, [t, h('input', { class: 'field', value: d[k] })]]));
