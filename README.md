@@ -128,7 +128,7 @@ npx vercel --prod
 - Groq's free plan allows about 100 requests a day per model; the backup model then takes over.
 - Real use would need clinical validation, consent and privacy review, login, and an encrypted database.
 
-What was assumed and left out on purpose is in [ASSUMPTIONS.md](ASSUMPTIONS.md).
+What was assumed and left out on purpose is in [ASSUMPTIONS.md](ASSUMPTIONS.md). The full write-up, with research, design choices and test results, is in [documentation/ScribeOS_Documentation.pdf](documentation/ScribeOS_Documentation.pdf).
 
 ## Credits
 
