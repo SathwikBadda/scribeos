@@ -45,6 +45,8 @@ These checks are plain Python in [`app/checks.py`](app/checks.py), so each one c
 
 ## How it works
 
+![Architecture: browser, stateless server and AI services](documentation/architecture.png)
+
 ```
 Browser   record / upload / paste            the recording is saved on the device first
    │
@@ -128,7 +130,7 @@ npx vercel --prod
 - Groq's free plan allows about 100 requests a day per model; the backup model then takes over.
 - Real use would need clinical validation, consent and privacy review, login, and an encrypted database.
 
-What was assumed and left out on purpose is in [ASSUMPTIONS.md](ASSUMPTIONS.md). The full write-up, with research, design choices and test results, is in [documentation/ScribeOS_Documentation.pdf](documentation/ScribeOS_Documentation.pdf).
+What was assumed and left out on purpose is in [ASSUMPTIONS.md](ASSUMPTIONS.md). The full write-up, with research, methodology, architecture and design choices, is in [documentation/ScribeOS_Documentation.pdf](documentation/ScribeOS_Documentation.pdf).
 
 ## Credits
 
